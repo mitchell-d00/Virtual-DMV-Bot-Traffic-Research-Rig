@@ -1,5 +1,7 @@
 # Virtual DMV / Machine Participation Governance Lab
 
+**[Open the live browser site](https://mitchell-d00.github.io/Virtual-DMV-Bot-Traffic-Research-Rig/)**
+
 **Mitchell D. McPhetridge — four-paper research corpus + executable reference rig.**
 
 This repository explores a focused governance question: **Under what locally declared conditions may an identified machine consumer participate in a resource relationship?** It does not regulate machine intelligence, issue real credentials, or establish legal permissions.
@@ -156,3 +158,7 @@ See `docs/TESTING.md` for limits and the browser smoke status. Regenerate eviden
 ## Attribution
 
 Research papers: Mitchell D. McPhetridge. Code in this draft ZIP is provided as an AI-assisted starter implementation for the author's inspection, modification and testing. The original papers have not been edited. See `PAPERS/README.md` and `CITATION.cff`.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
